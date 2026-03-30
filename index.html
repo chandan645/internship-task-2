@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Task 2 Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Task 2 Web page</h2>
+        <ul>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#todo">To‑Do</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <!-- Contact Form -->
+        <section id="contact" class="card">
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" required>
+                    <label>Name</label>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label>Email</label>
+                </div>
+
+                <div class="input-group">
+                    <textarea id="message" rows="4" required></textarea>
+                    <label>Message</label>
+                </div>
+
+                <button type="submit" class="btn">Submit</button>
+                <p id="formMessage"></p>
+            </form>
+        </section>
+
+        <!-- To‑Do List -->
+        <section id="todo" class="card">
+            <h2>To‑Do List</h2>
+
+            <div class="todo-input">
+                <input type="text" id="taskInput" placeholder="Add new task...">
+                <button id="addTask" class="btn">Add</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
